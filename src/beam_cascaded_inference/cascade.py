@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 from collections.abc import Iterable
-from typing import Any
+from typing import Any, Literal
 
 import apache_beam as beam
 from apache_beam.metrics import Metrics
@@ -18,8 +18,8 @@ from apache_beam.pvalue import TaggedOutput
 from beam_cascaded_inference.tier1_handler import DEFAULT_METRICS_NAMESPACE
 from beam_cascaded_inference.types import CascadedResult, TextExample, Tier1Output, Tier2Output
 
-TAG_RESOLVED = "resolved"
-TAG_ESCALATED = "escalated"
+TAG_RESOLVED: Literal["resolved"] = "resolved"
+TAG_ESCALATED: Literal["escalated"] = "escalated"
 
 
 def _build_tier1_result(
@@ -75,7 +75,12 @@ class _ConfidenceRouterDoFn(beam.DoFn):
         self._margin_threshold = margin_threshold
         self._metrics_namespace = metrics_namespace
 
-    def process(self, element: PredictionResult) -> Iterable[TaggedOutput]:
+    def process(
+        self, element: PredictionResult
+    ) -> Iterable[
+        TaggedOutput[Literal["resolved"], CascadedResult]
+        | TaggedOutput[Literal["escalated"], tuple[Tier1Output, TextExample]]
+    ]:
         example = element.example
         tier1 = element.inference
         if not isinstance(example, TextExample):
@@ -88,13 +93,12 @@ class _ConfidenceRouterDoFn(beam.DoFn):
         )
         if escalate:
             Metrics.counter(self._metrics_namespace, "tier2_escalated").inc()
-            yield TaggedOutput(TAG_ESCALATED, (tier1, example))
+            pair: tuple[Tier1Output, TextExample] = (tier1, example)
+            yield TaggedOutput(TAG_ESCALATED, pair)
         else:
             Metrics.counter(self._metrics_namespace, "tier1_resolved").inc()
-            yield TaggedOutput(
-                TAG_RESOLVED,
-                _build_tier1_result(example, tier1, tier_used="tier1"),
-            )
+            resolved_record: CascadedResult = _build_tier1_result(example, tier1, tier_used="tier1")
+            yield TaggedOutput(TAG_RESOLVED, resolved_record)
 
 
 class _FormatTier2SuccessDoFn(beam.DoFn):
