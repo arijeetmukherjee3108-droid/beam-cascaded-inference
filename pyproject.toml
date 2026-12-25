@@ -7,7 +7,7 @@ name = "beam-cascaded-inference"
 version = "0.1.0"
 requires-python = ">=3.11,<3.15"
 dependencies = [
-    "apache-beam>=2.78.0",
+    "apache-beam>=2.79.0",
 ]
 
 [project.optional-dependencies]
