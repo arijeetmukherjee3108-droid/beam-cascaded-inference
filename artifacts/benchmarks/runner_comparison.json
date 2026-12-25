@@ -1,0 +1,100 @@
+{
+  "threshold": 0.85,
+  "batch_size": 32,
+  "mock_input_tokens": 650,
+  "mock_output_tokens": 12,
+  "num_examples": 2003,
+  "exact_parity": true,
+  "runners": {
+    "FnApiRunner": {
+      "total_examples": 2003,
+      "labeled_examples": 2003,
+      "accuracy": 0.9800299550673989,
+      "tier1_resolved": 1562,
+      "tier2_escalated": 441,
+      "tier2_succeeded": 441,
+      "tier2_fallbacks": 0,
+      "tier1_model_loads": 1,
+      "tier2_calls": 441,
+      "tier2_cache_hits": 0,
+      "escalation_rate": 0.2201697453819271,
+      "fallback_rate": 0.0,
+      "wall_clock_s": 43.5285744089997,
+      "throughput_eps": 46.015750049141786,
+      "tier1_latency_ms": {
+        "count": 777,
+        "sum": 41855,
+        "mean": 53.86743886743887,
+        "min": 15,
+        "max": 252
+      },
+      "tier2_latency_ms": {
+        "count": 20,
+        "sum": 0,
+        "mean": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "num_input_tokens": 286650,
+      "num_output_tokens": 5292,
+      "pricing_preset": "gemini-3.5-flash-lite",
+      "estimated_cost_usd": 0.09922500000000001,
+      "projected_cost_per_100k_usd": 4.95381927109336,
+      "cost_by_preset": {
+        "gemini-3.5-flash-lite": {
+          "total_usd": 0.09922500000000001,
+          "per_100k_usd": 4.95381927109336
+        },
+        "gemini-4-hydrogen": {
+          "total_usd": 0.469665,
+          "per_100k_usd": 23.448077883175237
+        }
+      }
+    },
+    "PrismRunner": {
+      "total_examples": 2003,
+      "labeled_examples": 2003,
+      "accuracy": 0.9800299550673989,
+      "tier1_resolved": 1562,
+      "tier2_escalated": 441,
+      "tier2_succeeded": 441,
+      "tier2_fallbacks": 0,
+      "tier1_model_loads": 1,
+      "tier2_calls": 441,
+      "tier2_cache_hits": 0,
+      "escalation_rate": 0.2201697453819271,
+      "fallback_rate": 0.0,
+      "wall_clock_s": 47.2305865469998,
+      "throughput_eps": 42.40895882177511,
+      "tier1_latency_ms": {
+        "count": 761,
+        "sum": 44452,
+        "mean": 58.41261498028909,
+        "min": 13,
+        "max": 205
+      },
+      "tier2_latency_ms": {
+        "count": 20,
+        "sum": 0,
+        "mean": 0.0,
+        "min": 0,
+        "max": 0
+      },
+      "num_input_tokens": 286650,
+      "num_output_tokens": 5292,
+      "pricing_preset": "gemini-3.5-flash-lite",
+      "estimated_cost_usd": 0.09922500000000001,
+      "projected_cost_per_100k_usd": 4.95381927109336,
+      "cost_by_preset": {
+        "gemini-3.5-flash-lite": {
+          "total_usd": 0.09922500000000001,
+          "per_100k_usd": 4.95381927109336
+        },
+        "gemini-4-hydrogen": {
+          "total_usd": 0.469665,
+          "per_100k_usd": 23.448077883175237
+        }
+      }
+    }
+  }
+}

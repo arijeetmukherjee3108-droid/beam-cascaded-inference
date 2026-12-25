@@ -1,0 +1,252 @@
+{
+  "runner": "FnApiRunner",
+  "batch_size": 32,
+  "num_examples": 2003,
+  "calibrated_temperature": 0.4742326196099861,
+  "uncalibrated_temperature": 1.0,
+  "mock_input_tokens": 650,
+  "mock_output_tokens": 12,
+  "baseline_100k_all_tier2_usd": {
+    "gemini-3.5-flash-lite": 22.5,
+    "gemini-4-hydrogen": 106.5
+  },
+  "thresholds": [
+    0.0,
+    0.5,
+    0.6,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    0.99,
+    1.0
+  ],
+  "curves": {
+    "calibrated": [
+      {
+        "threshold": 0.0,
+        "accuracy": 0.9076385421867199,
+        "escalation_rate": 0.0,
+        "savings_vs_all_tier2_pct": 100.0,
+        "tier1_resolved": 2003,
+        "tier2_escalated": 0,
+        "cost_per_100k_flash_lite_usd": 0.0,
+        "cost_per_100k_hydrogen_usd": 0.0
+      },
+      {
+        "threshold": 0.5,
+        "accuracy": 0.9390913629555666,
+        "escalation_rate": 0.05691462805791313,
+        "savings_vs_all_tier2_pct": 94.30853719420868,
+        "tier1_resolved": 1889,
+        "tier2_escalated": 114,
+        "cost_per_100k_flash_lite_usd": 1.2805791313030455,
+        "cost_per_100k_hydrogen_usd": 6.061407888167748
+      },
+      {
+        "threshold": 0.6,
+        "accuracy": 0.9525711432850724,
+        "escalation_rate": 0.09735396904643036,
+        "savings_vs_all_tier2_pct": 90.26460309535696,
+        "tier1_resolved": 1808,
+        "tier2_escalated": 195,
+        "cost_per_100k_flash_lite_usd": 2.1904643035446827,
+        "cost_per_100k_hydrogen_usd": 10.368197703444833
+      },
+      {
+        "threshold": 0.7,
+        "accuracy": 0.9650524213679481,
+        "escalation_rate": 0.1417873190214678,
+        "savings_vs_all_tier2_pct": 85.82126809785322,
+        "tier1_resolved": 1719,
+        "tier2_escalated": 284,
+        "cost_per_100k_flash_lite_usd": 3.1902146779830245,
+        "cost_per_100k_hydrogen_usd": 15.100349475786318
+      },
+      {
+        "threshold": 0.75,
+        "accuracy": 0.9710434348477284,
+        "escalation_rate": 0.16275586620069896,
+        "savings_vs_all_tier2_pct": 83.72441337993011,
+        "tier1_resolved": 1677,
+        "tier2_escalated": 326,
+        "cost_per_100k_flash_lite_usd": 3.662006989515726,
+        "cost_per_100k_hydrogen_usd": 17.33349975037444
+      },
+      {
+        "threshold": 0.8,
+        "accuracy": 0.9760359460808787,
+        "escalation_rate": 0.1892161757363954,
+        "savings_vs_all_tier2_pct": 81.07838242636046,
+        "tier1_resolved": 1624,
+        "tier2_escalated": 379,
+        "cost_per_100k_flash_lite_usd": 4.257363954068897,
+        "cost_per_100k_hydrogen_usd": 20.15152271592611
+      },
+      {
+        "threshold": 0.85,
+        "accuracy": 0.9800299550673989,
+        "escalation_rate": 0.2201697453819271,
+        "savings_vs_all_tier2_pct": 77.98302546180729,
+        "tier1_resolved": 1562,
+        "tier2_escalated": 441,
+        "cost_per_100k_flash_lite_usd": 4.95381927109336,
+        "cost_per_100k_hydrogen_usd": 23.448077883175237
+      },
+      {
+        "threshold": 0.9,
+        "accuracy": 0.9860209685471792,
+        "escalation_rate": 0.2770843734398402,
+        "savings_vs_all_tier2_pct": 72.29156265601597,
+        "tier1_resolved": 1448,
+        "tier2_escalated": 555,
+        "cost_per_100k_flash_lite_usd": 6.234398402396406,
+        "cost_per_100k_hydrogen_usd": 29.50948577134299
+      },
+      {
+        "threshold": 0.95,
+        "accuracy": 0.9940089865202196,
+        "escalation_rate": 0.362955566650025,
+        "savings_vs_all_tier2_pct": 63.70444333499749,
+        "tier1_resolved": 1276,
+        "tier2_escalated": 727,
+        "cost_per_100k_flash_lite_usd": 8.166500249625562,
+        "cost_per_100k_hydrogen_usd": 38.65476784822766
+      },
+      {
+        "threshold": 0.99,
+        "accuracy": 0.9995007488766849,
+        "escalation_rate": 0.617573639540689,
+        "savings_vs_all_tier2_pct": 38.2426360459311,
+        "tier1_resolved": 766,
+        "tier2_escalated": 1237,
+        "cost_per_100k_flash_lite_usd": 13.895406889665502,
+        "cost_per_100k_hydrogen_usd": 65.77159261108338
+      },
+      {
+        "threshold": 1.0,
+        "accuracy": 1.0,
+        "escalation_rate": 1.0,
+        "savings_vs_all_tier2_pct": 0.0,
+        "tier1_resolved": 0,
+        "tier2_escalated": 2003,
+        "cost_per_100k_flash_lite_usd": 22.499999999999996,
+        "cost_per_100k_hydrogen_usd": 106.50000000000001
+      }
+    ],
+    "uncalibrated": [
+      {
+        "threshold": 0.0,
+        "accuracy": 0.9076385421867199,
+        "escalation_rate": 0.0,
+        "savings_vs_all_tier2_pct": 100.0,
+        "tier1_resolved": 2003,
+        "tier2_escalated": 0,
+        "cost_per_100k_flash_lite_usd": 0.0,
+        "cost_per_100k_hydrogen_usd": 0.0
+      },
+      {
+        "threshold": 0.5,
+        "accuracy": 0.9830254618072891,
+        "escalation_rate": 0.28756864702945584,
+        "savings_vs_all_tier2_pct": 71.24313529705442,
+        "tier1_resolved": 1427,
+        "tier2_escalated": 576,
+        "cost_per_100k_flash_lite_usd": 6.470294558162755,
+        "cost_per_100k_hydrogen_usd": 30.626060908637044
+      },
+      {
+        "threshold": 0.6,
+        "accuracy": 0.9965052421367948,
+        "escalation_rate": 0.417873190214678,
+        "savings_vs_all_tier2_pct": 58.212680978532205,
+        "tier1_resolved": 1166,
+        "tier2_escalated": 837,
+        "cost_per_100k_flash_lite_usd": 9.402146779830254,
+        "cost_per_100k_hydrogen_usd": 44.50349475786321
+      },
+      {
+        "threshold": 0.7,
+        "accuracy": 1.0,
+        "escalation_rate": 0.5686470294558162,
+        "savings_vs_all_tier2_pct": 43.13529705441837,
+        "tier1_resolved": 864,
+        "tier2_escalated": 1139,
+        "cost_per_100k_flash_lite_usd": 12.794558162755864,
+        "cost_per_100k_hydrogen_usd": 60.560908637044434
+      },
+      {
+        "threshold": 0.75,
+        "accuracy": 1.0,
+        "escalation_rate": 0.6630054917623565,
+        "savings_vs_all_tier2_pct": 33.69945082376435,
+        "tier1_resolved": 675,
+        "tier2_escalated": 1328,
+        "cost_per_100k_flash_lite_usd": 14.917623564653018,
+        "cost_per_100k_hydrogen_usd": 70.61008487269096
+      },
+      {
+        "threshold": 0.8,
+        "accuracy": 1.0,
+        "escalation_rate": 0.7608587119321019,
+        "savings_vs_all_tier2_pct": 23.914128806789815,
+        "tier1_resolved": 479,
+        "tier2_escalated": 1524,
+        "cost_per_100k_flash_lite_usd": 17.11932101847229,
+        "cost_per_100k_hydrogen_usd": 81.03145282076885
+      },
+      {
+        "threshold": 0.85,
+        "accuracy": 1.0,
+        "escalation_rate": 0.8681977034448327,
+        "savings_vs_all_tier2_pct": 13.18022965551673,
+        "tier1_resolved": 264,
+        "tier2_escalated": 1739,
+        "cost_per_100k_flash_lite_usd": 19.534448327508738,
+        "cost_per_100k_hydrogen_usd": 92.46305541687468
+      },
+      {
+        "threshold": 0.9,
+        "accuracy": 1.0,
+        "escalation_rate": 0.946580129805292,
+        "savings_vs_all_tier2_pct": 5.341987019470795,
+        "tier1_resolved": 107,
+        "tier2_escalated": 1896,
+        "cost_per_100k_flash_lite_usd": 21.29805292061907,
+        "cost_per_100k_hydrogen_usd": 100.8107838242636
+      },
+      {
+        "threshold": 0.95,
+        "accuracy": 1.0,
+        "escalation_rate": 0.9965052421367948,
+        "savings_vs_all_tier2_pct": 0.3494757863205189,
+        "tier1_resolved": 7,
+        "tier2_escalated": 1996,
+        "cost_per_100k_flash_lite_usd": 22.421367948077883,
+        "cost_per_100k_hydrogen_usd": 106.12780828756867
+      },
+      {
+        "threshold": 0.99,
+        "accuracy": 1.0,
+        "escalation_rate": 1.0,
+        "savings_vs_all_tier2_pct": 0.0,
+        "tier1_resolved": 0,
+        "tier2_escalated": 2003,
+        "cost_per_100k_flash_lite_usd": 22.499999999999996,
+        "cost_per_100k_hydrogen_usd": 106.50000000000001
+      },
+      {
+        "threshold": 1.0,
+        "accuracy": 1.0,
+        "escalation_rate": 1.0,
+        "savings_vs_all_tier2_pct": 0.0,
+        "tier1_resolved": 0,
+        "tier2_escalated": 2003,
+        "cost_per_100k_flash_lite_usd": 22.499999999999996,
+        "cost_per_100k_hydrogen_usd": 106.50000000000001
+      }
+    ]
+  }
+}
