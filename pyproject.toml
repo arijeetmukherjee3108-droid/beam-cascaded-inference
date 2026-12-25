@@ -23,6 +23,9 @@ ml = [
     "tokenizers>=0.20",
     "huggingface-hub>=0.25",
 ]
+gemini = [
+    "google-genai>=1.0.0",
+]
 
 [tool.setuptools.packages.find]
 where = ["src"]

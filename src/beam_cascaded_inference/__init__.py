@@ -1,6 +1,12 @@
 """Cascaded inference primitives for Apache Beam."""
 
 from beam_cascaded_inference.tier1_handler import Tier1OnnxModelHandler
+from beam_cascaded_inference.tier2_handler import (
+    CachingTier2ModelHandler,
+    GeminiTier2ModelHandler,
+    MockTier2ModelHandler,
+    Tier2InferenceError,
+)
 from beam_cascaded_inference.types import (
     CascadedResult,
     TextExample,
@@ -10,10 +16,14 @@ from beam_cascaded_inference.types import (
 )
 
 __all__ = [
+    "CachingTier2ModelHandler",
     "CascadedResult",
+    "GeminiTier2ModelHandler",
+    "MockTier2ModelHandler",
     "TextExample",
     "Tier1OnnxModelHandler",
     "Tier1Output",
+    "Tier2InferenceError",
     "Tier2Output",
     "TierUsed",
 ]
